@@ -513,3 +513,146 @@ h1, h2, h3, h4, h5, h6 {
     color: #35218b;
     font-weight: 400;
 }
+
+/* Header Tagline */
+
+.site-tagline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-style: italic;
+    color: #777777;
+    margin-top: -12px;
+    margin-bottom: 2px;
+}
+
+/* Editorial Body Text */
+
+.home-intro p,
+.about-page p,
+.contact-page p,
+.blog-description {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    line-height: 1.65;
+    font-weight: 400;
+    color: #444444;
+    letter-spacing: 0;
+}
+
+.about-page h1,
+.contact-page h1,
+.blog-page h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+/* Editorial Article Titles */
+
+.single-post h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+    color: #222222;
+}
+
+.post-content h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 42px;
+}
+
+.post-content h3 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.post-date {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 15px;
+    color: #777777;
+    text-transform: none;
+    letter-spacing: 0;
+}
+
+/* Editorial Homepage */
+
+.home-intro {
+    padding: 65px 0 45px;
+}
+
+.home-intro h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    color: #222222;
+}
+
+.home-intro p {
+    max-width: 680px;
+    font-size: 20px;
+    line-height: 1.75;
+    color: #444444;
+}
+
+/* Editorial Links */
+
+a {
+    color: #35218b;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #5943b5;
+    text-decoration: underline;
+}
+
+.navigation a {
+    font-size: 19px;
+    font-weight: 400;
+}
+
+.post-item h2 a,
+.recent-posts h3 a {
+    color: #35218b;
+    font-weight: 600;
+}
+
+/* Responsive Editorial Typography */
+
+@media (max-width: 600px) {
+
+    .site-name {
+        font-size: 38px;
+    }
+
+    .site-tagline {
+        font-size: 19px;
+    }
+
+    .navigation {
+        gap: 16px;
+    }
+
+    .navigation a {
+        font-size: 16px;
+    }
+
+    .home-intro h1 {
+        font-size: 34px;
+    }
+
+    .home-intro p,
+    .about-page p,
+    .contact-page p {
+        font-size: 18px;
+    }
+
+    .single-post h1 {
+        font-size: 32px;
+    }
+}
+
