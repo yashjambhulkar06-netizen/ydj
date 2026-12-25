@@ -741,3 +741,15 @@ body.wide-mode main.container {
         font-size: 16px;
     }
 }
+
+
+body.wide-mode main.container {
+    width: 92% !important;
+    max-width: 1150px !important;
+    transition: width 0.4s ease, max-width 0.4s ease;
+}
+
+body:not(.wide-mode) main.container {
+    width: 90% !important;
+    max-width: 760px !important;
+}
