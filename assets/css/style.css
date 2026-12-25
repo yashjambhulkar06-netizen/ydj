@@ -452,3 +452,64 @@ a {
     }
 
 }
+
+
+/* Classic Editorial Typography */
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #292929;
+    letter-spacing: normal;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Georgia, "Times New Roman", serif;
+    letter-spacing: normal;
+}
+
+.site-name,
+.navigation a {
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.post-content {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.85;
+    letter-spacing: normal;
+}
+
+
+/* Editorial Header */
+
+.site-header {
+    padding: 45px 0 55px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.header-content {
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+    text-align: center;
+}
+
+.site-name {
+    font-size: 54px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #292929;
+}
+
+.navigation {
+    justify-content: center;
+    gap: 25px;
+}
+
+.navigation a {
+    font-size: 19px;
+    color: #35218b;
+    font-weight: 400;
+}
