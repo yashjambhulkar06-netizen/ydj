@@ -1,22 +1,46 @@
 
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<div class="reading-progress">
-    <div class="reading-progress-bar" id="reading-progress-bar"></div>
-</div>
+    <title>{{ page.title }} | {{ site.title }}</title>
 
-<article class="single-post">
+    <meta name="description" content="{{ site.description }}">
 
-    <h1>{{ page.title }}</h1>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
 
-    <p class="post-date">
-        {{ page.date | date: "%B %d, %Y" }}
-    </p>
+<body>
 
-    <div class="post-content">
-        {{ content }}
-    </div>
+    {% include header.html %}
 
-</article>
+    <main class="container">
+
+        <div class="reading-progress">
+            <div class="reading-progress-bar" id="reading-progress-bar"></div>
+        </div>
+
+        <article class="single-post">
+
+            <h1>{{ page.title }}</h1>
+
+            <p class="post-date">
+                {{ page.date | date: "%B %d, %Y" }}
+            </p>
+
+            <div class="post-content">
+                {{ content }}
+            </div>
+
+        </article>
+
+    </main>
+
+    {% include footer.html %}
+
+    <script src="{{ '/assets/js/width-toggle.js' | relative_url }}"></script>
+
+</body>
+</html>
