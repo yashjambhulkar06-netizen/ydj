@@ -1,0 +1,49 @@
+---
+layout: default
+title: Home
+---
+
+<section class="home-intro">
+
+    <h1>Hello, I'm Yash.</h1>
+
+    <p>
+        Welcome to my personal blog. I write about technology,
+        software development, artificial intelligence, interests, thoughts and things
+        I learn along the way.
+    </p>
+
+    <p>
+        This is a space where I share my thoughts, interests, experiences,
+        experiments, and ideas.
+    </p>
+
+</section>
+
+<section class="recent-posts">
+
+    <h2>Latest Posts</h2>
+
+    {% for post in site.posts limit:5 %}
+
+        <article class="post-item">
+
+            <h3>
+                <a href="{{ post.url | relative_url }}">
+                    {{ post.title }}
+                </a>
+            </h3>
+
+            <p class="post-date">
+                {{ post.date | date: "%B %d, %Y" }}
+            </p>
+
+        </article>
+
+    {% endfor %}
+
+    <p class="all-posts-link">
+        <a href="{{ '/blog/' | relative_url }}">View all posts →</a>
+    </p>
+
+</section>

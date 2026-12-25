@@ -1,0 +1,301 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Base */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+/* Links */
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Main Container */
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Header */
+
+.site-header {
+    border-bottom: 1px solid #eeeeee;
+    padding: 22px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-name {
+    color: #222222;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.navigation {
+    display: flex;
+    gap: 24px;
+}
+
+.navigation a {
+    color: #555555;
+    font-size: 14px;
+}
+
+.navigation a:hover {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* Footer */
+
+.site-footer {
+    margin-top: 80px;
+    padding: 24px 0;
+    border-top: 1px solid #eeeeee;
+    color: #888888;
+    font-size: 13px;
+}
+
+.site-footer p {
+    text-align: center;
+}
+
+/* Homepage Introduction */
+
+.home-intro {
+    padding: 70px 0 50px;
+}
+
+.home-intro h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: -1px;
+}
+
+.home-intro p {
+    color: #555555;
+    font-size: 16px;
+    max-width: 650px;
+    margin-bottom: 16px;
+}
+
+/* Blog Page */
+
+.blog-page {
+    padding: 55px 0 20px;
+}
+
+.blog-page h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.blog-description {
+    color: #777777;
+    margin-bottom: 40px;
+}
+
+.post-item {
+    padding: 24px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.post-item h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.post-date {
+    color: #999999;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.post-excerpt {
+    color: #555555;
+    font-size: 15px;
+}
+
+/* Single Blog Post */
+
+.single-post {
+    padding: 55px 0 20px;
+}
+
+.single-post h1 {
+    font-size: 34px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+}
+
+.single-post .post-date {
+    margin-bottom: 35px;
+}
+
+.post-content {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.post-content h1,
+.post-content h2,
+.post-content h3 {
+    margin: 30px 0 12px;
+}
+
+.post-content p {
+    margin-bottom: 18px;
+}
+
+.post-content ul,
+.post-content ol {
+    margin: 0 0 20px 25px;
+}
+
+
+/* About Page */
+
+.about-page {
+    padding: 55px 0 20px;
+}
+
+.about-page h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.about-page p {
+    color: #555555;
+    font-size: 16px;
+    max-width: 650px;
+    margin-bottom: 18px;
+}
+
+/* Contact Page */
+
+.contact-page {
+    padding: 55px 0 20px;
+}
+
+.contact-page h1 {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+.contact-page p {
+    color: #555555;
+    font-size: 16px;
+    max-width: 650px;
+    margin-bottom: 18px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .navigation {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+
+    .home-intro h1 {
+        font-size: 30px;
+    }
+
+    .single-post h1 {
+        font-size: 28px;
+    }
+
+    .blog-page h1,
+    .about-page h1,
+    .contact-page h1 {
+        font-size: 28px;
+    }
+
+}
+
+/* 404 Error Page */
+
+.error-page {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.error-page h1 {
+    font-size: 80px;
+    color: #2563eb;
+}
+
+.error-page h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.error-page p {
+    color: #777777;
+    margin-bottom: 24px;
+}
+
+/* Recent Posts */
+
+.recent-posts {
+    padding: 20px 0;
+}
+
+.recent-posts h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.recent-posts .post-item {
+    padding: 18px 0;
+}
+
+.recent-posts .post-item h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.all-posts-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.footer-links {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 13px;
+}

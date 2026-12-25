@@ -1,0 +1,11 @@
+title: "Yash Jambhulkar"
+description: "My personal blog about technology, development , interests and thoughts."
+author: "Yash Jambhulkar"
+
+url: "https://yashjambhulkar06-netizen.github.io"
+baseurl: "/ydj"
+
+markdown: kramdown
+permalink: /blog/:title/
+include:
+  - _pages
