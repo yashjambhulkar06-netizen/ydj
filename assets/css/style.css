@@ -656,3 +656,88 @@ a:hover {
     }
 }
 
+/* Page Width Toggle */
+
+.width-toggle {
+    margin-top: 8px;
+    padding: 5px 12px;
+    background: transparent;
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    color: #35218b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.width-toggle:hover {
+    background: #f5f3ff;
+    border-color: #35218b;
+}
+
+/* Wide Page Mode */
+
+main.container {
+    max-width: 760px;
+    transition: max-width 0.4s ease;
+}
+
+body.wide-mode main.container {
+    max-width: 1150px;
+}
+
+/* Keep mobile layout comfortable */
+
+@media (max-width: 600px) {
+    body.wide-mode main.container {
+        max-width: 100%;
+    }
+}
+
+
+/* Minimal Navigation Width Toggle */
+
+.width-toggle {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #35218b;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.width-toggle:hover {
+    background: transparent;
+    border: none;
+    color: #5943b5;
+    text-decoration: underline;
+}
+
+/* Navigation Alignment */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.width-toggle {
+    white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+    .navigation {
+        gap: 16px;
+    }
+
+    .navigation a,
+    .width-toggle {
+        font-size: 16px;
+    }
+}
