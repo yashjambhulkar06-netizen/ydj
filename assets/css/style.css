@@ -753,3 +753,14 @@ body:not(.wide-mode) main.container {
     width: 90% !important;
     max-width: 760px !important;
 }
+
+@media (max-width: 600px) {
+    body.wide-mode main.container {
+        width: 90% !important;
+        max-width: 760px !important;
+    }
+
+    .width-toggle {
+        display: none;
+    }
+}
